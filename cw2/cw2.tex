@@ -1,0 +1,110 @@
+\documentclass{article}
+\usepackage{graphicx} % Required for inserting images
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[polish]{babel}
+\usepackage{lmodern}
+\usepackage[hidelinks]{hyperref} 
+\usepackage{booktabs}
+\usepackage{csvsimple}
+\usepackage[table]{xcolor}
+\usepackage{array}
+\usepackage{colortbl}
+\usepackage{amsmath}
+\usepackage{geometry}
+\usepackage{pdfpages}
+
+\begin{document}
+
+\begin{titlepage}
+\newgeometry{left=1.6in, right=2in}
+\vspace*{1.5cm}
+
+\noindent  \textcolor{gray}{\large Marszałek, Marynowski, Winowiecki} \\
+\vspace{1cm}
+
+\noindent \textbf{\Large Część laboratoryjna PAiR - Ćwiczenie 2} \\
+\vspace{0.5cm}
+
+\noindent {\large Układy automatycznej regulacji} \\
+
+
+Listopad 2026 \\
+
+\vspace{0.4cm}
+\noindent Politechnika Gdańska \\
+Wydział Elektroniki, Telekomunikacji i Informatyki \\
+Katedra Inżynierii Biomedycznej \\
+
+\begin{figure}[h]
+    \includegraphics[width=0.33\textwidth]{logol.jpg}
+\end{figure}
+\end{titlepage}
+
+
+
+
+\section*{Aparatura użyta do wykonania zadania}
+\begin{enumerate}
+    \item Układ laboratoryjny
+    \item Autotransformator
+    \item Rezystor dekadowy
+    \item Woltomierze cyfrowe
+    \item Amperomierz cyfrowy
+\end{enumerate}
+\section*{Sprawozdanie właściwe}
+
+\section{Przedstaw na wykresie zależność E, = f(E). Wyznacz minimalną wartość
+różnicy tych napięć, która zapewnia poprawną pracę.}
+-Filip
+
+\section{Na podstawie pomiarów wykonanych w pkt. 2 ćwiczenia wyznacz wartość R
+IR. Wyznaczone wartości przedstaw na wykresach IR=f(RL) oraz Ro=f(RL).Czy
+wartości R, IR zależą od rezystancji obciążenia R,? Jeśli tak, to czym jest to
+uwarunkowane?}
+-?
+\section{Na podstawie pomiarów wykonanych w pkt. 3 wyznacz charakterystyki
+1= f(E), I₄ = f(E). Zinterpretuj je.}
+-Filip
+\section{Jak zależą parametry odpowiedzi badanego stabilizatora na skokową zmianę
+rezystancji obciążenia R, która została zarejestrowana w pkt. 4, od wartości tej
+zmiany?}
+\begin{table}[!h]
+\centering
+\begin{tabular}{|l|llll|}
+\hline
+$R_1+R_2$                    & \multicolumn{1}{l|}{$315\Omega$} & \multicolumn{1}{l|}{$R_2$}        & \multicolumn{2}{l|}{$15\Omega$} \\ \hline
+$I_{O1}[mA]$                 & \multicolumn{1}{l|}{16.1}        & \multicolumn{1}{l|}{$I_{O2}[mA]$} & \multicolumn{2}{l|}{322}        \\ \hline
+$\Delta E_O$ & \multicolumn{4}{l|}{0.624V}                                                                            \\ \hline
+$\Delta t$                   & \multicolumn{4}{l|}{$5.88\mu s$}                                                                         \\ \hline
+\end{tabular}
+\label{tab:tab_z3}
+\caption{Pomiar czasu odpowiedzi na skokową zmianę rezystancji obciążenia}
+\end{table}
+
+-Piotr
+\section{Na podstawie wyników pomiarów wykonanych w pkt. 5 (tabela 5) przedstaw na
+wykresie zależności I = f(R₁) oraz E₁ = f(R). Zinterpretuj je.}
+
+\begin{table}[!h]
+\centering
+\begin{tabular}{|l|l|l|l|l|l|l|l|l|l|}
+\hline
+$R_L[\Omega]$ & 409  & 380  & 300  & 250  & 200  & 150  & 100  & 50   & 9     \\ \hline
+$I_O[mA]$     & 25.2 & 26.6 & 27.8 & 27.9 & 27.9 & 28   & 28   & 28.1 & 28.1  \\ \hline
+$E_L[V]$      & 9.75 & 9.53 & 7.79 & 6.42 & 5.04 & 3.65 & 2.27 & 0.87 & -0.28 \\ \hline
+\end{tabular}
+\label{tab:tab_z4}
+\caption{Badanie stabilizatora prądu}
+\end{table}
+-Piotr
+\section{Przedstaw na wykresie zależność E = f(R₁) (tabela 6 i 7). Zinterpretuj te
+charakterystyki. Wiedząc, że R1=2372 określ wartość napięcia stabilizowanego
+(patrz dane katalogowe LM317 - str. 26-28 instrukcji) i porównaj z wartościami
+otrzymanymi podczas ćwiczenia.}
+-?
+\section{Zamieść wnioski i spostrzeżenia.}
+-?
+\section*{Wnioski z pracy}
+-?  
+\end{document}

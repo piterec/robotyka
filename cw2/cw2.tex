@@ -13,6 +13,7 @@
 \usepackage{amsmath}
 \usepackage{geometry}
 \usepackage{pdfpages}
+\usepackage{placeins}
 
 \begin{document}
 
@@ -66,14 +67,12 @@ uwarunkowane?}
 \section{Na podstawie pomiarów wykonanych w pkt. 3 wyznacz charakterystyki
 1= f(E), I₄ = f(E). Zinterpretuj je.}
 -Filip
-\section{Jak zależą parametry odpowiedzi badanego stabilizatora na skokową zmianę
-rezystancji obciążenia R, która została zarejestrowana w pkt. 4, od wartości tej
-zmiany?}
+\section{Pomiar czasu odpowiedzi na skokową zmianę rezystancji obciążenia}
 \begin{table}[!h]
 \centering
 \begin{tabular}{|l|llll|}
 \hline
-$R_1+R_2$                    & \multicolumn{1}{l|}{$315\Omega$} & \multicolumn{1}{l|}{$R_2$}        & \multicolumn{2}{l|}{$15\Omega$} \\ \hline
+$R_1+R_2$                    & \multicolumn{1}{l|}{$315\Omega$} & \multicolumn{1}{l|}{$R_1$}        & \multicolumn{2}{l|}{$15\Omega$} \\ \hline
 $I_{O1}[mA]$                 & \multicolumn{1}{l|}{16.1}        & \multicolumn{1}{l|}{$I_{O2}[mA]$} & \multicolumn{2}{l|}{322}        \\ \hline
 $\Delta E_O$ & \multicolumn{4}{l|}{0.624V}                                                                            \\ \hline
 $\Delta t$                   & \multicolumn{4}{l|}{$5.88\mu s$}                                                                         \\ \hline
@@ -81,10 +80,12 @@ $\Delta t$                   & \multicolumn{4}{l|}{$5.88\mu s$}                 
 \label{tab:tab_z3}
 \caption{Pomiar czasu odpowiedzi na skokową zmianę rezystancji obciążenia}
 \end{table}
+\FloatBarrier
+Przełącznik $P_1$ zmienia wartość obciążenia z $314\Omega$ do $15\Omega$ \\[1\baselineskip]
+Prąd rośnie wówczas z $16.1 mA $ do $322mA$.\\[1\baselineskip]
+Napięcie wyjściowe odchyla się o $0.624V$ przez $5.88\mu s$, po którym stabilizator to stabilizuje. Gdyby różnica obciążeń była mniejsza, impuls również byłby mniejszy.
 
--Piotr
-\section{Na podstawie wyników pomiarów wykonanych w pkt. 5 (tabela 5) przedstaw na
-wykresie zależności I = f(R₁) oraz E₁ = f(R). Zinterpretuj je.}
+\section{Badanie stabilizatora prądu}
 
 \begin{table}[!h]
 \centering
@@ -97,7 +98,22 @@ $E_L[V]$      & 9.75 & 9.53 & 7.79 & 6.42 & 5.04 & 3.65 & 2.27 & 0.87 & -0.28 \\
 \label{tab:tab_z4}
 \caption{Badanie stabilizatora prądu}
 \end{table}
--Piotr
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.9\linewidth]{wykres_prad.png}
+    \label{fig:stab_prad}
+\end{figure}
+\begin{figure}
+    \centering
+    \includegraphics[width=0.9\linewidth]{wykres_napiecie.png}
+    \label{fig:stab_napiecie}
+\end{figure}
+
+\FloatBarrier
+W zakresie oporności $R_L\in(0\Omega ;300\Omega)$ prąd jest niemalże stały - układ działa jako stabilizator prądu, napięcie zaś rośnie w przybliżeniu liniowo (excel określił równanie prostej jako 0.03x -0.52 z parametrem dobroci dopasowania $R^2\approx1.0$), zgodnie z prawem Ohma dla stałego prądu. Dla Większych rezystancji stabilizator nie działa poprawnie.\\[1\baselineskip]
+Ujemna wartość napięcia dla $9\Omega$ wynika prawdopodobnie z błędu pomiarowego.
+
 \section{Przedstaw na wykresie zależność E = f(R₁) (tabela 6 i 7). Zinterpretuj te
 charakterystyki. Wiedząc, że R1=2372 określ wartość napięcia stabilizowanego
 (patrz dane katalogowe LM317 - str. 26-28 instrukcji) i porównaj z wartościami
